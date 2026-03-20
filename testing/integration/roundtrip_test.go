@@ -4,13 +4,13 @@ import (
 	"context"
 	"testing"
 
-	"github.com/zoobzio/cereal"
-	"github.com/zoobzio/cereal/bson"
-	"github.com/zoobzio/cereal/json"
-	"github.com/zoobzio/cereal/msgpack"
-	"github.com/zoobzio/cereal/xml"
-	"github.com/zoobzio/cereal/yaml"
-	codectest "github.com/zoobzio/cereal/testing"
+	"github.com/zoobz-io/cereal"
+	"github.com/zoobz-io/cereal/bson"
+	"github.com/zoobz-io/cereal/json"
+	"github.com/zoobz-io/cereal/msgpack"
+	"github.com/zoobz-io/cereal/xml"
+	"github.com/zoobz-io/cereal/yaml"
+	codectest "github.com/zoobz-io/cereal/testing"
 )
 
 // --- Codec interface tests ---

@@ -3,7 +3,7 @@ package msgpack
 
 import (
 	"github.com/vmihailenco/msgpack/v5"
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 )
 
 // msgpackCodec implements cereal.Codec for MessagePack.

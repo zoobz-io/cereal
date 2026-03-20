@@ -1,13 +1,13 @@
 # Cereal
 
-[![CI](https://github.com/zoobzio/cereal/actions/workflows/ci.yml/badge.svg)](https://github.com/zoobzio/cereal/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/zoobzio/cereal/branch/main/graph/badge.svg)](https://codecov.io/gh/zoobzio/cereal)
-[![Go Report Card](https://goreportcard.com/badge/github.com/zoobzio/cereal)](https://goreportcard.com/report/github.com/zoobzio/cereal)
-[![CodeQL](https://github.com/zoobzio/cereal/actions/workflows/codeql.yml/badge.svg)](https://github.com/zoobzio/cereal/actions/workflows/codeql.yml)
-[![Go Reference](https://pkg.go.dev/badge/github.com/zoobzio/cereal.svg)](https://pkg.go.dev/github.com/zoobzio/cereal)
-[![License](https://img.shields.io/github/license/zoobzio/cereal)](LICENSE)
-[![Go Version](https://img.shields.io/github/go-mod/go-version/zoobzio/cereal)](https://github.com/zoobzio/cereal)
-[![Release](https://img.shields.io/github/v/release/zoobzio/cereal)](https://github.com/zoobzio/cereal/releases)
+[![CI](https://github.com/zoobz-io/cereal/actions/workflows/ci.yml/badge.svg)](https://github.com/zoobz-io/cereal/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/zoobz-io/cereal/branch/main/graph/badge.svg)](https://codecov.io/gh/zoobz-io/cereal)
+[![Go Report Card](https://goreportcard.com/badge/github.com/zoobz-io/cereal)](https://goreportcard.com/report/github.com/zoobz-io/cereal)
+[![CodeQL](https://github.com/zoobz-io/cereal/actions/workflows/codeql.yml/badge.svg)](https://github.com/zoobz-io/cereal/actions/workflows/codeql.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/zoobz-io/cereal.svg)](https://pkg.go.dev/github.com/zoobz-io/cereal)
+[![License](https://img.shields.io/github/license/zoobz-io/cereal)](LICENSE)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/zoobz-io/cereal)](https://github.com/zoobz-io/cereal)
+[![Release](https://img.shields.io/github/v/release/zoobz-io/cereal)](https://github.com/zoobz-io/cereal/releases)
 
 Boundary-aware serialization for Go. Transform data differently as it crosses system boundaries—encrypt for storage, mask for APIs, hash on receive.
 
@@ -52,7 +52,7 @@ sent, _ := proc.Send(ctx, loaded)
 ## Install
 
 ```bash
-go get github.com/zoobzio/cereal
+go get github.com/zoobz-io/cereal
 ```
 
 Requires Go 1.24+
@@ -66,8 +66,8 @@ import (
     "context"
     "fmt"
 
-    "github.com/zoobzio/cereal"
-    "github.com/zoobzio/cereal/json"
+    "github.com/zoobz-io/cereal"
+    "github.com/zoobz-io/cereal/json"
 )
 
 type User struct {

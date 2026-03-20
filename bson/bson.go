@@ -2,7 +2,7 @@
 package bson
 
 import (
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 	"go.mongodb.org/mongo-driver/bson"
 )
 

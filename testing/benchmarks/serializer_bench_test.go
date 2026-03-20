@@ -4,9 +4,9 @@ import (
 	"context"
 	"testing"
 
-	"github.com/zoobzio/cereal"
-	"github.com/zoobzio/cereal/json"
-	codectest "github.com/zoobzio/cereal/testing"
+	"github.com/zoobz-io/cereal"
+	"github.com/zoobz-io/cereal/json"
+	codectest "github.com/zoobz-io/cereal/testing"
 )
 
 func BenchmarkProcessor_Store_NoTransformation(b *testing.B) {

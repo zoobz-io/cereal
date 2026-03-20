@@ -4,7 +4,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 )
 
 // testCodec is a simple JSON codec for testing without importing cereal/json.

@@ -2,7 +2,7 @@
 package yaml
 
 import (
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 	"gopkg.in/yaml.v3"
 )
 
