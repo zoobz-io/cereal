@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/zoobzio/capitan"
+	"github.com/zoobz-io/capitan"
 )
 
 // Signals for codec events.

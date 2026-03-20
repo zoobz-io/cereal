@@ -4,7 +4,7 @@ package json
 import (
 	"encoding/json"
 
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 )
 
 // jsonCodec implements cereal.Codec for JSON.

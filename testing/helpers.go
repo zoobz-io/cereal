@@ -4,7 +4,7 @@ package testing
 import (
 	"testing"
 
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 )
 
 // TestKey returns a valid 32-byte AES key for testing.

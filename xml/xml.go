@@ -4,7 +4,7 @@ package xml
 import (
 	"encoding/xml"
 
-	"github.com/zoobzio/cereal"
+	"github.com/zoobz-io/cereal"
 )
 
 // xmlCodec implements cereal.Codec for XML.
